@@ -1,0 +1,16 @@
+@import url("shared.css");
+
+.hobby-card span {
+  display: inline-grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--primary-soft);
+  color: #93c5fd;
+  font-weight: 900;
+}
+
+.hobby-card h2 {
+  margin: 18px 0 10px;
+}

@@ -1,0 +1,9 @@
+@import url("shared.css");
+
+.timeline-item h2 {
+  margin: 8px 0;
+}
+
+.card h3 {
+  margin: 8px 0 10px;
+}

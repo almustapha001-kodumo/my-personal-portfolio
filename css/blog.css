@@ -1,0 +1,20 @@
+@import url("shared.css");
+
+.blog-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.post-card h2 {
+  margin: 10px 0;
+}
+
+.read-link {
+  color: #93c5fd;
+  font-weight: 900;
+}
+
+@media (max-width: 920px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}

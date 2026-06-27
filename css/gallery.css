@@ -1,0 +1,54 @@
+@import url("shared.css");
+
+.masonry {
+  column-count: 3;
+  column-gap: 18px;
+}
+
+.masonry figure {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 18px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  break-inside: avoid;
+  box-shadow: var(--shadow);
+}
+
+.masonry img {
+  width: 100%;
+  filter: grayscale(1);
+  transform: scale(1.01);
+  transition: filter 0.35s ease, transform 0.35s ease;
+}
+
+.masonry figure:hover img {
+  filter: grayscale(0);
+  transform: scale(1.06);
+}
+
+.masonry figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 18px;
+  color: #ffffff;
+  font-weight: 900;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.74));
+}
+
+@media (max-width: 920px) {
+  .masonry {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 620px) {
+  .masonry {
+    column-count: 1;
+  }
+}

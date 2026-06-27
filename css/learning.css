@@ -1,0 +1,9 @@
+@import url("shared.css");
+
+.timeline {
+  max-width: 900px;
+}
+
+.timeline-item {
+  animation: fadeUp 0.75s ease both;
+}

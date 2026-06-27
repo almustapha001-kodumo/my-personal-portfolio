@@ -1,0 +1,9 @@
+@import url("shared.css");
+
+.about-hero .hero-panel {
+  border-color: rgba(96, 165, 250, 0.38);
+}
+
+.about-hero h2 {
+  font-size: 2rem;
+}
